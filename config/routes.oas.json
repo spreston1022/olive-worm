@@ -22,10 +22,7 @@
             }
           },
           "policies": {
-            "inbound": [
-              "api-key-inbound-1",
-              "custom-code-inbound"
-            ]
+            "inbound": []
           }
         },
         "operationId": "new-route-dfb1d206"
